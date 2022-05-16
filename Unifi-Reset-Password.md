@@ -16,7 +16,8 @@ Criando Hash em PHP
 
 ![image](https://user-images.githubusercontent.com/9101840/168616959-7af8b7a6-f25e-43d6-b704-aa6c3df41bb6.png)
 
-senha padrão igual a password
+alterando a senha:
+
 mongo --port 27117 ace --eval "db.admin.update( { 'name' : 'rodolfocr' }, { $set : { 'x_shadow' : '$6$9Ter1EZ9$4jCiS7zC2evEYQWdlHsRNdun.oHYmjm77kh8hENa.YtCiZFMWkAdYKwxNU.0tbnOcO7IXWX83B5W.cUxxPFvm0' } } )"
 
 
